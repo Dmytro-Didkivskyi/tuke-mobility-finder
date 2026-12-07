@@ -5,10 +5,18 @@ import { Route } from '../types'
 export function Nav({ route }: { route: Route }) {
   return (
     <nav aria-label="Hlavná navigácia" className="nav">
-      <button className={route === 'search' || route === 'results' ? 'active' : ''} onClick={() => navigate('search')}>
+      <button
+        className={route === 'search' || route === 'results' ? 'active' : ''}
+        aria-current={route === 'search' || route === 'results' ? 'page' : undefined}
+        onClick={() => navigate('search')}
+      >
         Hľadať mobilitu
       </button>
-      <button className={route === 'steps' ? 'active' : ''} onClick={() => navigate('steps')}>
+      <button
+        className={route === 'steps' ? 'active' : ''}
+        aria-current={route === 'steps' ? 'page' : undefined}
+        onClick={() => navigate('steps')}
+      >
         Moje kroky
       </button>
       <a href="mailto:erasmus@tuke.sk">Kontakt na koordinátora</a>
