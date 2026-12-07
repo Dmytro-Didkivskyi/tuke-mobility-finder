@@ -1,0 +1,10 @@
+{
+  "description": "Pomáha študentom TUKE vyhľadávať zahraničné mobility, porovnávať partnerské univerzity a sledovať podmienky aj kroky prihlášky.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
