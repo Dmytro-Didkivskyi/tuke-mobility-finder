@@ -27,3 +27,9 @@ export const applicationSteps = [
   'Pripraviť Learning Agreement',
   'Overiť termín prihlášky',
 ]
+
+export const requirements = [
+  'Overiť vhodný odbor',
+  'Overiť dostupné predmety',
+  'Kontaktovať koordinátora',
+]
