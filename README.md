@@ -19,7 +19,7 @@ Produkčný build: `npm run build`
 
 ## Videoprezentácia
 
-[Odkaz na video (YouTube)](DOPLŇ_ODKAZ)
+[Odkaz na video (YouTube)](https://youtu.be/NbmtGaQzzpY?is=1pbODmLfbNTQxvk4)
 
 Video ukazuje hlavný scenár, problémový scenár a zobrazenie na mobilnom zariadení.
 
