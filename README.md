@@ -19,7 +19,7 @@ Produkčný build: `npm run build`
 
 ## Videoprezentácia
 
-[Odkaz na video (YouTube)](https://youtu.be/NbmtGaQzzpY?is=1pbODmLfbNTQxvk4)
+[Odkaz na video (YouTube)](https://youtu.be/NbmtGaQzzpY)
 
 Video ukazuje hlavný scenár, problémový scenár a zobrazenie na mobilnom zariadení.
 
@@ -57,10 +57,10 @@ Prototyp je vytvorený v Reacte (Vite, TypeScript). Údaje o mobilitách sú sim
 ## Reflexia
 
 **Ktoré pôvodné rozhodnutie sa ukázalo ako nesprávne:**
-DOPLŇ – napr. voľné textové polia vo formulári; pri implementácii sa ukázalo, že pri voľnom texte filter nemá s čím porovnať hodnotu, preto sú nahradené výberom.
+Vo formulári som pôvodne navrhol voľné textové polia. Pri implementácii sa ukázalo, že pri voľnom texte nie je s čím hodnotu porovnať a používateľ môže zadať niečo, pre čo neexistuje žiadna mobilita. Preto som ich nahradil rozbaľovacími zoznamami.
 
 **Ktorý problém zostal nevyriešený:**
-DOPLŇ – napr. obrazovka „Moje kroky“ zobrazuje vždy rovnakú univerzitu (Universidad de Granada) a neviaže sa na mobilitu, ktorú si používateľ uložil v detaile; checklist na problémovej obrazovke nie je interaktívny.
+Obrazovka „Moje kroky“ zobrazuje vždy rovnakú univerzitu a nie je prepojená s mobilitou, ktorú si používateľ uložil v detaile. Checklist na problémovej obrazovke nie je interaktívny.
 
 **Čo by som overil alebo zmenil v ďalšej iterácii:**
-DOPLŇ – napr. prepojiť „Moje kroky“ s vybranou mobilitou a ukladať postup; overiť druhým používateľským testovaním, či je upozornenie na problémovej obrazovke dostatočne zrozumiteľné.
+Prepojil by som „Moje kroky“ s vybranou mobilitou a ukladal postup aj po zatvorení stránky. Druhým používateľským testovaním by som overil, či je upozornenie na problémovej obrazovke dostatočne zrozumiteľné.
